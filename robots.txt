@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /CoverLetter_MarkPark.pdf
 
 Sitemap: https://mark-park.com/sitemap.xml
